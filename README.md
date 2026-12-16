@@ -63,4 +63,4 @@ Review the plan before applying. See the teardown guide when finished.
 The original exercise recorded a successful Resource Group apply. Remaining infrastructure is proposed and requires live validation. No application/database workloads, production HA, comprehensive egress controls or disaster recovery are implemented. CI validates configuration only, not deployment. Do not publish state, plans, keys or personal identifiers.
 
 ## Author
-Giovanni Amanam Udoaka — [Engineering portfolio](https://solutionworld.site.je/).
+OBASI EBUKA LIVINUS
